@@ -11,17 +11,21 @@
 
         <nav class="nav">
             <h3 class="logo">Logo</h3>
+            <!-- Скрытый чекбокс для управления меню -->
+            <input type="checkbox" id="burger-toggle" class="burger-checkbox">
+            
+            <!-- Кнопка-бургер (связана с чекбоксом через for="burger-toggle") -->
+            <label for="burger-toggle" class="burger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
             <div class="nav2">
-                <a href="about.html" class="nav__link">About</a>
+                <a href="index.html" class="nav__link">About</a>
                 <a href="#" class="nav__link">Work</a>
-                <a href="#" class="nav__link">Contact</a>
+                <a href="Contact" class="nav__link">Contact</a>
             </div>
         </nav>
-
-<div class="wrapper">
-
-
-    <main>
 
         <section class="hero">
             <div class="container hero-container">
@@ -37,6 +41,9 @@
                 </div>
             </div>
         </section>
+
+
+<div class="wrapper">
 
         <section class="content">
             <div class="container">
@@ -57,44 +64,34 @@
             </div>
         </section>
 
-    </main>
+
+        <footer class="footer" id="Contact">
+            <div class="contact-text">
+                <h2>Let’s work together</h2>
+                <p>This is a template Figma file, turned <br>into code using Anima. Learn more <br>at AnimaApp.com This is a template <br>Figma file, turned into code using <br>Anima. Learn more at AnimaApp.com</p>
+                <div class="contact-img">
+                    <img src="img/photos/discord.png" alt="Дискорд" />
+                    <img src="img/photos/facebook.png" alt="Фейсбук"/>
+                    <img src="img/photos/dribbble (1).png" alt="Баскетбол"/>
+                    <img src="img/photos/nstagram.png" alt="Инстаграм"/>
+                    <img src="img/photos/behance (1).png" alt="Бе"/>
+                </div>
+            </div>
+            <form class="form">
+                <fieldset>
+                    <div class="contact-form">
+                        <input type="text" id="name" name="name" placeholder="Name" required />
+                        <input type="email" id="email" name="email" placeholder="Email" required />
+                        <textarea type="message" id="message" name="message" placeholder="Type your message here" rows="6" cols="30" required></textarea>
+                        <button type="submit">Submit</botton>
+                    </div> 
+                </fieldset>
+            </form> 
+        </footer>            
+
 
 </div>
-<!--     <nav class="nav">
-            <h3 class="logo">Logo</h3>
-            <div class="nav2">
-                <a href="about.html" class="nav__link">About</a>
-                <a href="#" class="nav__link">Work</a>
-                <a href="#" class="nav__link">Contact</a>
-            </div>
-    </nav>
-
-    <div class="wrapper">
-
-        <header class="header">
-                <div class="row">
-                    <div class="img-col">
-                        <img src="img/photos/man.png" alt="мужчина" />
-                        <p><b>Pablo Designero</b></p>
-                        <p>Designer & Unicorn Trainer</p>
-                    </div> 
-                    <div class="text-col">
-                        <p><b>Bio:</b></p>
-                        <p>Father of 3 humans, 5 unicorns & 2 dogs, I design since I can remember it. I often get asked where I get my inspiration from: in everyday’s lil’ details. And sometimes in leftover food I find in my beard.</p>
-                    </div>
-                </div>
-        </header>
-            
-        <section>
-            <div class="hero">
-
-            </div>
-        </section>
 
 
-
-    </div> -->
-
-    
 </body>
 </html>

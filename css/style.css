@@ -4,6 +4,10 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Epilogue', sans-serif;
     background-color: #ffffff;
@@ -14,6 +18,7 @@ body {
 /* центрирование для всего кроме навигации*/
 .wrapper {
     max-width: 1280px;
+    width: 100%;
     margin: 0 auto;
     padding: 0 40px;
 }
@@ -57,7 +62,7 @@ body {
 }
 
 .hero {
-    width: 1280px;
+    max-width: 1280px;
     height: 624px;
 }
 
@@ -98,11 +103,21 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 60px ;
+    padding: 60px;
     border-top: 2px solid #929292;
-    border-bottom: 2px solid #929292;
+    border-bottom: 2px solid #afafaf;
     margin-bottom: 80px;
     margin-top: 0px;
+}
+
+.brands img:hover{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.brands img:active{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
 }
 
 /* карточки скилов  */
@@ -122,10 +137,6 @@ body {
     gap: 125px;
 }
 
-.card {
-    flex: 1;
-}
-
 .card-icon {
     width: 130px;
     height: 130px;
@@ -133,22 +144,27 @@ body {
 }
 
 .card h3 {
-    font-size: 18px;
+    font-size: 27px;
     font-weight: 600;
     margin-bottom: 10px;
 }
 
 .card p {
-    font-size: 14px;
+    font-size: 17px;
     color: #666;
     line-height: 1.4;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    transition: transform 0.2s ease-in-out;
 }
 
 /* карточки клиентов */
 .clients {
     display: flex;
     justify-content: space-between;
-    margin: 100px 100px 100px 150px;
+    margin: 100px 100px 100px;
     flex-direction: column;
     align-items: center;
     margin-bottom: 150px;
@@ -169,7 +185,7 @@ body {
 .card2 {
     background-color: #FFFCF5;
     border: 1px solid #FFD285;
-    padding: 30px 50px 30px 30px;
+    padding: 15px 20px;
     gap: 10px;
 }
 
@@ -195,6 +211,7 @@ body {
 /* сетка работ */
 .work {
     margin-bottom: 100px;
+    border-bottom: 2px solid #afafaf;
 }
 
 .work h2 {
@@ -223,18 +240,31 @@ body {
 .work-item p {
     font-size: 17px;
     color: #666;
+    margin-bottom: 20px;
+}
+
+.work-item:hover{
+    transform: scale(0.89);
+    transition: transform 0.2s ease-in-out;
+}
+
+.work-item:active{
+    transform: scale(0.89);
+    transition: transform 0.2s ease-in-out;
 }
 
 /* подвал*/
 .footer {
     display: flex;
-    justify-content: space-between;
-    border-top: 2px solid #929292;
+    max-width: 1200px;
+    max-height: 529px;
     background-color: #ffffff;
+    gap: 190px;
 }
 
-.contact-text h2 {
-    margin-top: 70px;
+.contact-text h3 {
+    font-size: 32px;
+    margin-top: 10px;
     margin-bottom: 20px;
 }
 
@@ -249,13 +279,17 @@ body {
     gap: 13px; /* надо джумать */
 }
 
-/* form */
-.form {
+.contact-img {
     display: flex;
-    flex-direction: column;
     gap: 20px;
 }
 
+/* form */
+.form {
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+}
 
 .contact-form button {
     background-color: #2D2D2D;
@@ -265,33 +299,28 @@ body {
     margin-top: 40px; 
 }
 
+.contact-form button:hover {
+    transition: opacity 0.2s ease;
+    opacity: 0.8;
+}
+
 fieldset {
     border: 0;
     border-radius: 8px;
-    padding: 20px;
+    padding: 5px;
     margin-bottom: 24px;
 }
 
-label {
-    display: block;
-    margin-top: 16px;
-    margin-bottom: 6px;
-    font-size: 14px;
-    font-weight: 500;
-    color: #555555;
-}
-
-input[type="text"], /* над этим работать */
+input[type="text"], 
 input[type="email"],
-input[type="message"] {
+textarea[type="message"] {
     width: 100%;
-    padding: 12px 14px;
-    font-size: 15px;
-    font-family: inherit;
+    padding: 21px 30px;
+    margin-top: 20px;
+    font-size: 17px;
     color: #2D2D2D;
     background-color: #F3F3F3;
-    border: 1px solid #d0d0d0;
-    border-radius: 8px;
+    border: 1px solid #F3F3F3;
     box-sizing: border-box;
     transition: 
         border-color 0.2s ease,
@@ -300,16 +329,367 @@ input[type="message"] {
 }
 
 
-
-
-
-/* @keyframes fadeInUp {
-    from {
-        transform: translateY(20px);
-        opacity: 0;
+@media(max-width:768px){
+    .wrapper {
+        padding: 0 40px;
     }
-    to {
-        transform: translateY(0);
-        opacity: 1;
+
+    /* шапка сайта(текст и картинка) */
+    .row {
+        flex-direction: column;
+        margin-top: 40px;
+        /* margin: 50px; */
     }
-} */
+    .text-col,
+    .img-col {
+        width: 100%;
+        max-width: 100%;
+        text-align:left;
+        margin-top: 40px;
+    }
+    .text-col h1 {
+        font-size: 60px;
+        font-weight: 700;
+        line-height: 1.05;
+        margin-bottom: 30px;
+        line-height: 1.05;
+    }
+
+    .text-col h3 {
+        font-size: 20px;
+    }
+
+    .text-col p {
+        font-size: 16px;
+        color: #2D2D2D;
+        margin-bottom: 50px;
+    }
+
+    .img {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    /* логотипы брендов */ /*??????????*/
+    .brands {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        justify-items: center; 
+        align-items: center;
+        margin-top: 200px;
+        gap: 65px; 
+        padding: 60px;
+        border-top: 2px solid #929292;
+        border-bottom: 2px solid #afafaf;
+        margin-bottom: 80px;
+    }
+    .logo-item:nth-child(4) {
+        grid-column: 2; 
+    }
+
+    .logo-item:nth-child(5) {
+        grid-column: 3;
+    }
+
+    /* карточки скилов  */
+    .cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 125px;
+    }
+    .card {
+        width: calc(50% - 15px); 
+        min-width: 250px;
+    }
+
+    /* карточки клиентов */ /*??????????*/
+    .clients {
+        display: flex;
+        justify-content: space-between;
+        margin: 100px 100px 100px;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 150px;
+    }
+
+    .cards2 {
+        display: flex;
+        flex-direction: column;
+        background-color: #ffffff;
+        gap: 67px;
+    }
+
+    /* сетка работ */
+    .work-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    /* подвал*/  
+    .footer {
+        display: flex;
+        flex-direction: column;
+        max-width: 1200px;
+        height: auto;
+        padding: 40px 20px;
+        gap: 40px;
+        background-color: #ffffff;
+    }
+
+    .contact-text {
+        padding: 0;
+        text-align: center;
+    }
+
+    .contact-text h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 32px;
+    }
+
+    .contact-text p {
+        margin-bottom: 30px;
+        color: #2D2D2D;
+        font-size: 16px;
+    }
+
+    .contact-text img {
+        width: 32px;
+        height: 32px;
+        gap: 10px; 
+    }
+
+    .contact-img {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* form */
+    .form {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form button {
+        background-color: #2D2D2D;
+        padding: 15px 30px;
+        color: #ffffff;
+        font-size: 20px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    fieldset {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 0;
+        width: 100%;
+    }
+
+    input[type="text"], 
+    input[type="email"],
+    textarea[type="message"] {
+        width: 100%;
+        padding: 21px 30px;
+        margin-top: 10px;
+        font-size: 17px;
+        color: #2D2D2D;
+        background-color: #F3F3F3;
+        border: 1px solid #F3F3F3;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+        transition: 
+            border-color 0.2s ease,
+            background-color 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+}
+
+@media(max-width: 480px){
+    .wrapper {
+        padding: 0 20px;
+    }
+
+    /* шапка сайта(текст и картинка) */
+    .row {
+        flex-direction: column;
+        margin: 50px;
+    }
+    .text-col,
+    .img-col {
+        width: 100%;
+        max-width: 100%;
+        text-align:left;
+    }
+    .text-col h1 {
+        font-size: 60px;
+    }
+
+    .text-col h3 {
+        font-size: 20px;
+    }
+
+    .img-col {
+        max-width: 100%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    /* логотипы брендов */ /*??????????*/
+    .brands {
+        display: flex;
+        justify-content: center; /* Выравнивание по центру по горизонтали */
+        align-items: center;     /* Выравнивание по центру по вертикали */
+        gap: 40px;               /* Одинаковое расстояние между логотипами */
+        flex-wrap: wrap;         /* Чтобы на маленьких экранах они переносились */
+        padding: 20px;
+    }
+
+    .brands img{
+        max-height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .logo-item:nth-child(4) {
+        grid-column: 2; 
+    }
+
+    .logo-item:nth-child(5) {
+        grid-column: 3;
+    }
+
+    /* карточки скилов  */
+    .cards {
+        display: flex;
+        flex-direction: column;
+        padding: 0px;
+        gap: 125px;
+    }
+
+    /* карточки клиентов */ /*??????????*/
+    .clients {
+        display: flex;
+        justify-content: space-between;
+        margin: 0px 0px 0px;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 150px;
+    }
+
+    .cards2 {
+        display: flex;
+        flex-direction: column;
+        background-color: #ffffff;
+        gap: 67px;
+    }
+
+    /* сетка работ */
+    .work-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* подвал*/  
+    .footer {
+        display: flex;
+        flex-direction: column;
+        max-width: 1200px;
+        height: auto;
+        padding: 40px 20px;
+        gap: 40px;
+        background-color: #ffffff;
+        margin: 0;
+    }
+
+    .contact-text {
+        padding: 0;
+        text-align: center;
+    }
+
+    .contact-text h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 32px;
+    }
+
+    .contact-text p {
+        margin-bottom: 30px;
+        color: #2D2D2D;
+        font-size: 16px;
+    }
+
+    .contact-text img {
+        width: 32px;
+        height: 32px;
+        gap: 10px; 
+    }
+
+    .contact-img {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* form */
+    .form {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form button {
+        background-color: #2D2D2D;
+        padding: 15px 30px;
+        color: #ffffff;
+        font-size: 20px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    fieldset {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 0;
+        width: 100%;
+    }
+
+    input[type="text"], 
+    input[type="email"],
+    textarea[type="message"] {
+        width: 100%;
+        padding: 21px 30px;
+        margin-top: 10px;
+        font-size: 17px;
+        color: #2D2D2D;
+        background-color: #F3F3F3;
+        border: 1px solid #F3F3F3;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+        transition: 
+            border-color 0.2s ease,
+            background-color 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+}

@@ -5,11 +5,23 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Epilogue', sans-serif;
     color: #111111;
     line-height: 1.5;
     background-color: #ffffff;
+}
+
+/* центрирование для всего кроме навигации*/
+.wrapper {
+    max-width: 1280px;
+    width: auto;
+    margin: 0 auto;
+    padding: 0 40px;
 }
 
 /* навигация */
@@ -26,6 +38,12 @@ body {
 .logo {
     font-size: 20px;
     font-weight: 700;
+}
+
+/* Чекбокс и кнопка скрыты на десктопе */
+.burger-checkbox,
+.burger-btn {
+    display: none;
 }
 
 .nav2 {
@@ -72,6 +90,16 @@ body {
     margin-bottom: 15px;
 }
 
+.profile-img:hover{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.profile-img:active{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
 .profile-info p {
     font-size: 17px;
     color: #2D2D2D;
@@ -86,15 +114,14 @@ body {
 
 /* Cекция с текстом  */
 .content {
-    padding: 80px 0;
     max-width: 700px;
-    margin: 0 auto;
+    margin: 120px 250px;
 }
 
 .text {
     font-size: 24px;
     margin-bottom: 60px;
-    line-height: 1;
+    line-height: 1.5;
 }
 
 .container-text {
@@ -109,3 +136,418 @@ body {
     margin-bottom: 5px;
     font-size: 16px;
 }
+
+/* подвал*/
+.footer {
+    display: flex;
+    max-width: 1200px;
+    max-height: 450px;
+    margin: 100px;
+    background-color: #ffffff;
+    gap: 190px;
+    border-top: 2px solid #afafaf;
+}
+
+.contact-text h2 {
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+.contact-text p {
+    margin-bottom: 60px;
+    color: #2D2D2D;
+}
+
+.contact-text img {
+    width: 36px;
+    height: 36px;
+    gap: 13px; 
+}
+
+.contact-img {
+    display: flex;
+    gap: 20px;
+}
+
+/* form */
+.form {
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+}
+
+.contact-form button {
+    background-color: #2D2D2D;
+    padding: 25px 82px;
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 40px; 
+}
+
+.contact-form button:hover {
+    transition: opacity 0.2s ease;
+    opacity: 0.8;
+}
+
+fieldset {
+    border: 0;
+    border-radius: 8px;
+    padding: 5px;
+    margin-bottom: 24px;
+}
+
+input[type="text"], /* над этим работать */
+input[type="email"],
+textarea[type="message"] {
+    width: 100%;
+    padding: 21px 30px;
+    margin-top: 20px;
+    font-size: 17px;
+    color: #2D2D2D;
+    background-color: #F3F3F3;
+    border: 1px solid #F3F3F3;
+    box-sizing: border-box;
+    transition: 
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+@media(max-width:768px){
+    .wrapper {
+        padding: 0 40px;
+    }
+    
+    /* секция с About */
+    .hero {
+        flex-direction: column;
+        background-color: #F9E6F0; 
+        padding: 120px;
+        width: 100%;
+    }
+
+    .hero-container {
+        display: flex;
+        gap: 70px;
+        align-items: flex-start;
+        justify-content: center; 
+        flex-direction: column;
+    }
+
+    .profile-block {
+        display: flex;
+        flex-direction: column;
+        margin: 0 100px 0 100px;
+        width: 300px;
+    }
+
+    .profile-img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 1px solid #2D2D2D;
+        margin-bottom: 15px;
+    }
+
+    .profile-info p {
+        font-size: 17px;
+        color: #2D2D2D;
+    }
+
+    .bio-text {
+        margin-top: 0px;
+        margin: 0 30px 0 30px;
+        max-width: 450px;
+        padding-top: 20px; 
+        font-size: 20px;
+    }
+
+    /* Cекция с текстом  */
+    .content {
+        max-width: 700px;
+        margin: 50px 50px;
+    }
+
+    .text {
+        font-size: 24px;
+        margin-bottom: 60px;
+        line-height: 1.5;
+    }
+
+    .container-text {
+        font-size: 16px;
+    }
+
+    .color-text {
+        background-color: #009379; 
+        color: #F6DCE9;
+        padding: 5px ;
+        display: block;
+        margin-bottom: 5px;
+        font-size: 16px;
+    }
+
+    /* подвал*/  /*??????????*/
+    .footer {
+        display: flex;
+        flex-direction: column;
+        max-width: 1200px;
+        height: auto;
+        padding: 40px 20px;
+        gap: 40px;
+        background-color: #ffffff;
+    }
+
+    .contact-text {
+        padding: 0;
+        text-align: center;
+    }
+
+    .contact-text h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 32px;
+    }
+
+    .contact-text p {
+        margin-bottom: 30px;
+        color: #2D2D2D;
+        font-size: 16px;
+    }
+
+    .contact-text img {
+        width: 32px;
+        height: 32px;
+        gap: 10px; 
+    }
+
+    .contact-img {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* form */
+    .form {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form button {
+        background-color: #2D2D2D;
+        padding: 15px 30px;
+        color: #ffffff;
+        font-size: 20px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    fieldset {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 0;
+        width: 100%;
+    }
+
+    input[type="text"], 
+    input[type="email"],
+    textarea[type="message"] {
+        width: 100%;
+        padding: 21px 30px;
+        margin-top: 10px;
+        font-size: 17px;
+        color: #2D2D2D;
+        background-color: #F3F3F3;
+        border: 1px solid #F3F3F3;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+        transition: 
+            border-color 0.2s ease,
+            background-color 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+}
+
+
+@media(max-width: 480px){
+    .wrapper {
+        padding: 0 20px;
+    }
+
+    /* секция с About */
+    .hero {
+        flex-direction: column;
+        background-color: #F9E6F0; 
+        padding: 20px 0;
+        width: 100%;
+    }
+
+    .hero-container {
+        display: flex;
+        gap: 70px;
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .profile-block {
+        display: flex;
+        flex-direction: column;
+        margin: 0 40px 0 40px;
+        width: 200px;
+    }
+
+    .profile-img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 1px solid #2D2D2D;
+        margin-bottom: 15px;
+    }
+
+    .profile-img:hover{
+        transform: scale(1.1);
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .profile-img:active{
+        transform: scale(1.1);
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .profile-info p {
+        font-size: 17px;
+        color: #2D2D2D;
+    }
+
+    .bio-text {
+        margin-top: 30px;
+        max-width: 450px;
+        padding-top: 20px; 
+        font-size: 17px;
+    }
+
+    /* Cекция с текстом  */
+    .content {
+        max-width: 700px;
+        margin: 0px 0px;
+    }
+
+    .text {
+        font-size: 24px;
+        margin-bottom: 60px;
+        line-height: 1.5;
+    }
+
+    .container-text {
+        font-size: 16px;
+    }
+
+    .color-text {
+        background-color: #009379; 
+        color: #F6DCE9;
+        padding: 5px ;
+        display: block;
+        margin-bottom: 5px;
+        font-size: 16px;
+    }
+
+    /* подвал*/  
+    .footer {
+        display: flex;
+        flex-direction: column;
+        max-width: 1200px;
+        height: auto;
+        padding: 40px 20px;
+        gap: 40px;
+        background-color: #ffffff;
+        margin: 0;
+    }
+
+    .contact-text {
+        padding: 0;
+        text-align: center;
+    }
+
+    .contact-text h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 32px;
+    }
+
+    .contact-text p {
+        margin-bottom: 30px;
+        color: #2D2D2D;
+        font-size: 16px;
+    }
+
+    .contact-text img {
+        width: 32px;
+        height: 32px;
+        gap: 10px; 
+    }
+
+    .contact-img {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* form */
+    .form {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form button {
+        background-color: #2D2D2D;
+        padding: 15px 30px;
+        color: #ffffff;
+        font-size: 20px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    fieldset {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 0;
+        width: 100%;
+    }
+
+    input[type="text"], 
+    input[type="email"],
+    textarea[type="message"] {
+        width: 100%;
+        padding: 21px 30px;
+        margin-top: 10px;
+        font-size: 17px;
+        color: #2D2D2D;
+        background-color: #F3F3F3;
+        border: 1px solid #F3F3F3;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+        transition: 
+            border-color 0.2s ease,
+            background-color 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+} 
