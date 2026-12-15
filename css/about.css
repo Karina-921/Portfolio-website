@@ -112,6 +112,16 @@ body {
     font-size: 17px;
 }
 
+.bio-text:hover{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.bio-text:active{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
 /* Cекция с текстом  */
 .content {
     max-width: 700px;
@@ -383,6 +393,11 @@ textarea[type="message"] {
         padding: 0 20px;
     }
 
+    .nav {
+        margin-left: 20px; 
+        gap: 80px;
+    }
+
     /* секция с About */
     .hero {
         flex-direction: column;
@@ -402,7 +417,7 @@ textarea[type="message"] {
     .profile-block {
         display: flex;
         flex-direction: column;
-        margin: 0 40px 0 40px;
+        margin: 0 90px 0 90px;
         width: 200px;
     }
 

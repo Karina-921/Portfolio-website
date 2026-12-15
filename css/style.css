@@ -98,6 +98,16 @@ body {
     height: auto;
 }
 
+.img-col:hover{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.img-col:active{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
 /* логотипы брендов */
 .brands {
     display: flex;
@@ -160,6 +170,12 @@ body {
     transition: transform 0.2s ease-in-out;
 }
 
+.card{
+    transform: translateY(0);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    will-change: transform;
+} 
+
 /* карточки клиентов */
 .clients {
     display: flex;
@@ -187,6 +203,9 @@ body {
     border: 1px solid #FFD285;
     padding: 15px 20px;
     gap: 10px;
+    transform: translateY(0);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    will-change: transform;
 }
 
 .card2 h3 {
@@ -194,6 +213,12 @@ body {
     margin-bottom: 80px;
     color: #2D2D2D;
     line-height: 1;
+}
+
+.card2:hover{
+    transform: translateY(-8px);
+    transition: transform 0.2s ease-in-out;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
 }
 
 .stars img {
@@ -246,11 +271,13 @@ body {
 .work-item:hover{
     transform: scale(0.89);
     transition: transform 0.2s ease-in-out;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
 }
 
 .work-item:active{
     transform: scale(0.89);
     transition: transform 0.2s ease-in-out;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
 }
 
 /* подвал*/
@@ -521,10 +548,15 @@ textarea[type="message"] {
         padding: 0 20px;
     }
 
+    .nav {
+        margin-left: 20px; 
+        gap: 80px;
+    }
+
     /* шапка сайта(текст и картинка) */
     .row {
         flex-direction: column;
-        margin: 50px;
+        margin: 0;
     }
     .text-col,
     .img-col {
