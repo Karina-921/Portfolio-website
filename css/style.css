@@ -153,7 +153,7 @@ body {
     margin-bottom: 20px;
 }
 
-.card h3 {
+.card h2 {
     font-size: 27px;
     font-weight: 600;
     margin-bottom: 10px;
@@ -340,7 +340,7 @@ fieldset {
 
 input[type="text"], 
 input[type="email"],
-textarea[type="message"] {
+textarea[id="message"] {
     width: 100%;
     padding: 21px 30px;
     margin-top: 20px;
@@ -526,7 +526,7 @@ textarea[type="message"] {
 
     input[type="text"], 
     input[type="email"],
-    textarea[type="message"] {
+    textarea[id="message"] {
         width: 100%;
         padding: 21px 30px;
         margin-top: 10px;
@@ -709,7 +709,7 @@ textarea[type="message"] {
 
     input[type="text"], 
     input[type="email"],
-    textarea[type="message"] {
+    textarea[id="message"] {
         width: 100%;
         padding: 21px 30px;
         margin-top: 10px;

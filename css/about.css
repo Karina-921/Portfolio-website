@@ -184,6 +184,7 @@ body {
     display: flex;
     justify-content: right;
     flex-direction: column;
+    margin-top: 50px;
 }
 
 .contact-form button {
@@ -208,7 +209,7 @@ fieldset {
 
 input[type="text"], /* над этим работать */
 input[type="email"],
-textarea[type="message"] {
+textarea[id="message"] {
     width: 100%;
     padding: 21px 30px;
     margin-top: 20px;
@@ -370,7 +371,7 @@ textarea[type="message"] {
 
     input[type="text"], 
     input[type="email"],
-    textarea[type="message"] {
+    textarea[id="message"] {
         width: 100%;
         padding: 21px 30px;
         margin-top: 10px;
@@ -550,7 +551,7 @@ textarea[type="message"] {
 
     input[type="text"], 
     input[type="email"],
-    textarea[type="message"] {
+    textarea[id="message"] {
         width: 100%;
         padding: 21px 30px;
         margin-top: 10px;
